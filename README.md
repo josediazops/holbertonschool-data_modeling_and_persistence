@@ -28,7 +28,8 @@ This repository contains SQL practice for operations on a single table, allowing
 | `sql_crud/2-select_all.sql` | Retrive all the data from a table exactly as it is stored. |
 | `sql_crud/3-select_columns.sql` | Retrives partial information from the table. |
 | `4-filter_by_genre.sql 4-filter_by_price.sql 4-filter_with_and.sql 4-filter_with_or.sql` | Contains a larger version of the table, rows and more diverse data. |
-|`5-update_by_id.sql 5-update_by_condition.sql 5-update_with_and.sql` | Modifying existing data using the update statement. |
+| `5-update_by_id.sql 5-update_by_condition.sql 5-update_with_and.sql` | Modifying existing data using the update statement. |
+| `6-delete_by_id.sql 6-delete_by_condition.sql 6-delete_with_and.sql` | Removes rows from a table using the delete statement. |
 
 
 ## How to Use
@@ -49,6 +50,9 @@ sqlite3 my_database.db < 4-filter_with_or.sql
 sqlite3 my_database.db < 5-update_by_id.sql
 sqlite3 my_database.db < 5-update_by_condition.sql
 sqlite3 my_database.db < 5-update_with_and.sql
+sqlite3 my_database.db < 6-delete_by_id.sql
+sqlite3 my_database.db < 6-dekete_by_condition.sql
+sqlite3 my_database.db < 6-delete_with_and.sql
 ``` 
 
 
