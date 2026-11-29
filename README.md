@@ -27,6 +27,8 @@ This repository contains SQL practice for operations on a single table, allowing
 | `sql_crud/1-insert_data.sql` | Inserts the five required book records. |
 | `sql_crud/2-select_all.sql` | Retrive all the data from a table exactly as it is stored. |
 | `sql_crud/3-select_columns.sql` | Retrives partial information from the table. |
+| `4-filter_by_genre.sql 4-filter_by_price.sql 4-filter_with_and.sql 4-filter_with_or.sql` | Contains a larger version of the table, rows and more diverse data. |
+|
 
 
 ## How to Use
