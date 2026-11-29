@@ -26,6 +26,8 @@ This repository contains SQL practice for operations on a single table, allowing
 | `sql_crud/0-create_table.sql` | Creates a simple table that stores information about books. |
 | `sql_crud/1-insert_data.sql` | Inserts the five required book records. |
 | `sql_crud/2-select_all.sql` | Retrive all the data from a table exactly as it is stored. |
+| `sql_crud/3-select_columns.sql` | Retrives partial information from the table. |
+
 
 ## How to Use
 
@@ -37,6 +39,7 @@ This repository contains SQL practice for operations on a single table, allowing
 sqlite3 my_database.db < 0-create_table.sql
 sqlite3 my_database.db < 1-insert_data.sql
 sqlite3 my_database.db < 2-select_all.sql
+sqlite3 my_database.db < 3-select_columns.sql
 ``` 
 
 
