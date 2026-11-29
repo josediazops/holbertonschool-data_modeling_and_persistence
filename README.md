@@ -24,6 +24,7 @@ This repository contains SQL practice for operations on a single table, allowing
 | File | Purpose |
 |---|---|
 | `sql_crud/0-create_table.sql` | Creates a simple table that stores information about books. |
+| `sql_crud/1-insert_data.sql | Inserts the five required book records. |
 
 ## How to Use
 
@@ -33,6 +34,7 @@ This repository contains SQL practice for operations on a single table, allowing
 
 ```bash
 sqlite3 my_database.db< 0-create_table.sql
+sqlite3 my_database.db < 1-insert_data.sql
 ``` 
 
 
