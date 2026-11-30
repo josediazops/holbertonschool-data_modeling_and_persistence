@@ -31,6 +31,7 @@ This repository contains SQL practice for operations on a single table, allowing
 | `5-update_by_id.sql 5-update_by_condition.sql 5-update_with_and.sql` | Modifying existing data using the update statement. |
 | `6-delete_by_id.sql 6-delete_by_condition.sql 6-delete_with_and.sql` | Removes rows from a table using the delete statement. |
 | `7-order_by_price_asc.sql 7-order_by_year_desc.sql 7-limit_results.sql 7-order_and_limit.sql` | Ordering and limiting results |
+| `8-count_books.sql 8-average_price.sql 8-max_stock.sql 8-total_stock.sql 8-min_price.sql` | Aggregate functions in one single sql query. |
 
 
 ## How to Use
@@ -58,6 +59,11 @@ sqlite3 my_database.db < 7-order_by_price_asc.sql
 sqlite3 my_database.db < 7-order_by_year_desc.sql
 sqlite3 my_database.db < 7-limit_result.sql
 sqlite3 my_database.db < 7-order_and_limit.sql
+sqlite3 my_database.db < 8-count_books.sql
+sqlite3 my_database.db < 8-average_price.sql
+sqlite3 my_database.db < 8-max_stock.sql
+sqlite3 my_database.db < 8-total_stock.sql
+sqlite3 my_database.db < 8-min_price.sql
 ``` 
 
 
